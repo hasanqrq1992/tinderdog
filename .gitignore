@@ -1,0 +1,10 @@
+# Solutions (course answers)
+solution.html
+css/solution.css
+
+# Reference / goal assets
+goal images/
+
+# Editor & OS junk
+.history/
+.DS_Store
